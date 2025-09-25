@@ -1,0 +1,8 @@
+{
+    "name": "appointmentScanner",
+    "summary": "Scans emails for appointments and creates calendar files.",
+    "version": "0.1-dev",
+    "author": "Gemini and Thomas Stopinski",
+    "description": "This add-on scans the content of an open email in Outlook Classic or Thunderbird, finds appointment details, and creates a standard .ics calendar file that can be imported into a calendar application.",
+    "url": "https://github.com/StopinskiThomas/termine-automate"
+}
